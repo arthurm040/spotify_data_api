@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:sqlite:C:\Users\haend\PycharmProjects\spotify_data\spotify.db
+    driver-class-name: org.sqlite.JDBC
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+
+    show-sql: true
+    properties:
+        hibernate:
+          format_sql: true
+          use_sql_comments: true
+
+#logging:
+#  level:
+#    org.hibernate.SQL: DEBUG
+#    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
